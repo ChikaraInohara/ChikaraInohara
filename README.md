@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
   </a>
   <a href="https://x.com/InoharaChikara" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo" />
+    <img src="https://img.shields.io/static/v1?message=X&logo=x&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="x logo" />
   </a>
   <a href="https://qiita.com/chikara_inohara" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Qiita&logo=qiita&label=&color=55C500&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="qiita logo" />
@@ -21,49 +21,50 @@
 
 ###
 
-<h3 align="left">👩‍💻 About Me</h3>
+<h3 align="left">👨‍💻 About Me</h3>
 
 <p align="left">
-I'm an Infrastructure Engineer based in Japan, passionate about building highly reliable, automated, and scalable systems. With a strong foundation in on-premise virtualization (Proxmox VE / VMware) and Linux server administration, I specialize in bridging the gap between traditional infrastructure and modern cloud-native practices.
+Infrastructure Engineer based in Japan, focused on <b>AWS, Linux, networking, and IaC</b>. I started out on the on-premises side — running Linux servers, Proxmox VE, and VMware — and now spend most of my time automating cloud infrastructure, tightening IAM security, and building repeatable DevOps workflows.
 <br><br>
-I am currently an undergraduate student in <b>Computer Science at the University of the People (Class of 2028)</b>, continuously expanding my academic and practical knowledge. My goal is to become a top-tier DevOps/SRE professional who can design robust architectures, automate operational toil with IaC, and ensure service availability through advanced observability.
+I'm also pursuing a B.S. in <b>Computer Science at the University of the People (Class of 2028)</b> while working full-time. Outside of work, I write hands-on technical notes on <a href="https://dev.to/chikarainohara">DEV.to (EN)</a> and <a href="https://qiita.com/chikara_inohara">Qiita (JP)</a>.
+<br><br>
+🌍 <b>Life goal:</b> Live in Europe with my wife, work fully remote, and travel the world.
 </p>
 
 ###
 
-<h3 align="left">🚀 My Engineering Journey & Focus</h3>
+<h3 align="left">🚀 What I Work On & Explore</h3>
 
-<p align="left">
-I actively design, deploy, and break things in my <b>home lab</b> to deepen my understanding of distributed systems and automation. My progress and projects are documented on <a href="https://qiita.com/chikara_inohara">Qiita(JP)</a>, <a href="https://dev.to/chikarainohara">DEV.to(ENG)</a>, and here on GitHub.
-</p>
-
-- **Virtualization & Storage:** Deeply focused on designing and operating **Proxmox VE** clusters. Currently exploring distributed storage solutions like **Ceph** to ensure high availability.
-- **Infrastructure as Code (IaC) & Automation:** Transitioning from manual operations to fully automated, code-defined infrastructure using **Terraform** and **Ansible**.
-- **Observability & Monitoring:** Building proactive monitoring and alerting systems. Experienced with **Zabbix**, and currently implementing cloud-native observability stacks using **Prometheus** & **Grafana**.
-- **Containerization & Orchestration:** Deploying and managing applications using **Docker** and exploring **Kubernetes** to understand modern microservices architectures.
+- **Cloud & Security Automation (AWS):** Designing multi-account networks (Transit Gateway), remediating over-permissive IAM policies with **Policy Sentry** and **Parliament**, and catching misconfigurations early in CI (**GitLab CI** / **Checkov**).
+- **Infrastructure as Code (IaC):** Replacing manual setup with reproducible infrastructure using **Terraform** and **Ansible**.
+- **Linux, Networking & High Availability:** Building and testing failover setups (HAProxy, Keepalived, Linux network namespaces) and running a **Proxmox VE** home lab to break and verify things locally.
+- **Observability & Containers:** Moving from traditional monitoring (**Zabbix**) toward cloud-native stacks (**Prometheus**, **Grafana**, **Docker**, and **Kubernetes**).
 
 ###
 
 <h3 align="left">🛠️ Tech Stack</h3>
 
-**Core Technologies & Infrastructure:**
+**Cloud, Virtualization & Networking:**
 <p align="left">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=FF9900" alt="AWS" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
   <img src="https://img.shields.io/badge/VMware-666666?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware" />
-  <img src="https://img.shields.io/badge/cisco-%231BA0D7.svg?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
 </p>
 
-**Automation, IaC & Scripting:**
+**IaC, CI/CD & Scripting:**
 <p align="left">
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
   <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
+  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-**Observability & Cloud-Native:**
+**Observability & Containers:**
 <p align="left">
   <img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix" />
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
